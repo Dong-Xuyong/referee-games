@@ -39,6 +39,31 @@ main {
   flex-shrink: 0;
 }
 
+/* Title is the hub link. Shell still ellipsizes .dx-title; keep this short name fully visible and the focus ring unclipped. */
+.dx-header .dx-title {
+  display: flex;
+  align-items: center;
+  overflow: visible;
+  text-overflow: clip;
+}
+
+.dx-title-link {
+  display: inline-flex;
+  align-items: center;
+  box-sizing: border-box;
+  min-height: 44px;
+  min-width: 44px;
+  color: inherit;
+  text-decoration: none;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+
+.dx-title-link:focus-visible {
+  outline: 2px solid var(--dx-accent, #1d4ed8);
+  outline-offset: 2px;
+}
+
 .section-title {
   margin: 16px 4px 10px;
   font-size: 0.78rem;
